@@ -1,0 +1,6 @@
+__pycache__/
+*.mp4
+extracted_frames/
+annotated_frames/
+yolov8n.pt
+.env
